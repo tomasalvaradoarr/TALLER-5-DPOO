@@ -1,0 +1,11 @@
+Cliente: Tomas
+Dirección: Calle 123
+----------------
+Hamburguesa
+            12000
+Papas
+            5000
+----------------
+Precio Neto:  17000
+IVA:          3230
+Precio Total: 20230
